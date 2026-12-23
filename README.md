@@ -20,6 +20,15 @@ Sou um estudante de **Desenvolvimento de Sistemas no IFPE** (2024-2026) e **Esta
 
 ---
 
+---
+
+### 📬 Contatos
+
+- 📧 **Email:** joaovitor223344joao@gmail.com
+- 💼 **LinkedIn:** [João Victor da Paz](https://www.linkedin.com/in/jvpazn/)
+
+---
+
 ### 🛠️ Tech Stack
 
 <div align="center">
